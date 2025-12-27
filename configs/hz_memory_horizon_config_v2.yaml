@@ -1,0 +1,12 @@
+input:
+  hz_csv: data/raw/hz_compilation.csv
+
+model:
+  kernel: exp
+  z_to_t_approx: lcdm_fiducial
+  delta_prior_gyr: [0.1, 10.0]
+  allow_toy: true   # <-- toy run allowed; turn off once you load real compilation
+
+output:
+  out_json: outputs/hz_delta_fit_v2.json
+  out_csv: outputs/hz_delta_grid_v2.csv
