@@ -1,0 +1,25 @@
+# ITP Core Parameters Sims config v1
+
+paths:
+  hz_data_csv: data/raw/hz_compilation.csv
+  out_dir: results
+
+hz_memory_horizon:
+  gp:
+    enabled: true
+    kernel: "RBF+White"
+    seed: 123
+  osc_fit:
+    enabled: true
+    model: "sinusoid_residual"
+    # Δ will be inferred; this sets the prior range in Gyr
+    delta_prior_gyr: [0.2, 6.0]
+
+wz_drift:
+  enabled: false
+
+s8_suppression:
+  enabled: false
+
+phase_correlation:
+  enabled: false
