@@ -179,6 +179,16 @@ def main(cfg_path: str) -> None:
     z = df["z"].to_numpy(float)
     H = df["H"].to_numpy(float)
     sH = df["sigmaH"].to_numpy(float)
+    # --------------------------------------------------
+# Optional filter by measurement kind (CC / BAO / SN)
+# --------------------------------------------------
+kind_filter = cfg.get("input", {}).get("kind_filter", None)
+if kind_filter is not None:
+    if "kind" not in df.columns:
+        raise KeyError(
+            "Config requested input.kind_filter, but data has no 'kind' column."
+        )
+    df = df[df["kind"].astype(str).isin([str(k) for k in kind_filter])].copy()
 
     # Basic safety checks
     if len(df) < 10 and not allow_toy:

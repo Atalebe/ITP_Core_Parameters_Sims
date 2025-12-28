@@ -1,0 +1,16 @@
+input:
+  hz_csv: data/derived/hz/hz_compilation_clean_v1.csv
+  kind_filter: ["BAO"]
+
+model:
+  kernel: exp
+  z_to_t_approx: lcdm_fiducial
+  delta_prior_gyr: [0.2, 20.0]
+  n_grid: 400
+  allow_toy: false
+  min_points: 10
+  allow_small_n: true
+
+output:
+  out_json: outputs/hz_delta_fit_bao_v1.json
+  out_csv: outputs/hz_delta_grid_bao_v1.csv

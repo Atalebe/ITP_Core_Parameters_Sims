@@ -1,0 +1,17 @@
+{
+  "git": {
+    "commit": "fa0c274",
+    "branch": "main",
+    "dirty": "yes"
+  },
+  "input": "/home/satal/ITP_Core_Parameters_Sims/data/external/hz/hz_compilation_master_v1.csv",
+  "output": "/home/satal/ITP_Core_Parameters_Sims/data/derived/hz/hz_compilation_clean_v1.csv",
+  "n_points": 11,
+  "kinds": {
+    "CC": 6,
+    "BAO": 5,
+    "SN": 0,
+    "OTHER": 0
+  },
+  "notes": "Cleaned + schema-validated H(z) compilation. Use this derived CSV in inference configs."
+}

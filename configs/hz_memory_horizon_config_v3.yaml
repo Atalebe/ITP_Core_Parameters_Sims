@@ -1,0 +1,12 @@
+input:
+  hz_csv: data/derived/hz/hz_compilation_clean_v1.csv
+
+model:
+  kernel: exp
+  z_to_t_approx: lcdm_fiducial
+  delta_prior_gyr: [0.2, 20.0]
+  allow_toy: false
+
+output:
+  out_json: outputs/hz_delta_fit_v3.json
+  out_csv: outputs/hz_delta_grid_v3.csv
